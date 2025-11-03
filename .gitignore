@@ -1,0 +1,35 @@
+
+```gitignore
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pkl
+*.log
+
+# Environment files
+*.env
+.env
+venv/
+.env.*
+
+# macOS and Windows OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter / Streamlit temp
+.ipynb_checkpoints/
+.streamlit/
+
+# FAISS and model cache
+rag_index/*.index
+rag_index/*.pkl
+
+# Datasets
+data/**
+
+# Notebook outputs
+*.ipynb
